@@ -1,0 +1,7 @@
+# RESTOP
+> Logiciel de gestion des achats, stocks et factures fournisseurs pour restaurants.
+
+- [Site officiel](https://digigroupe.com/)
+- [Présentation, fonctionnalités et limites](https://www.digigroupe.fr/solutions/restop.html)
+
+Les options, intégrations, prix et limites dépendent de l'offre et doivent être confirmés sur les pages officielles. Les espaces applicatifs ne sont pas des ressources publiques.
